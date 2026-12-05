@@ -312,7 +312,16 @@ APPLE_PRICING_USD: Dict[str, Dict[str, float]] = {
         '42MM': 399.0,
         '46MM': 429.0,
     },
-    
+
+    'APPLE WATCH SERIES 11': {
+        '42MM': 399.0,
+        '46MM': 429.0,
+    },
+    'APPLE WATCH SERIES 12': {
+        '42MM': 399.0,
+        '46MM': 449.0,
+    },
+
     # Apple Watch Ultra 3
     'APPLE WATCH ULTRA 3': {
         '49MM': 799.0,
@@ -460,6 +469,7 @@ APPLE_WATCH_STRAP_VARIANTS: Dict[str, Dict[str, str]] = {
         "BK": "Black",
         "BC": "Black/Charcoal",
         "S": "Starlight",
+        "SND": "Sand",
         "AB": "Anchor Blue",
         "LBL": "Light Blue",
     },
@@ -541,7 +551,7 @@ def extract_apple_watch_variants() -> dict:
     Returns:
         {
             "strap_sizes": {"SM": "Small/Medium", "ML": "Medium/Large", "OS": "One Size"},
-            "strap_colors": {"LB": "Light Blush", "BK": "Black", "AB": "Anchor Blue", "LBL": "Light Blue"}
+            "strap_colors": {"LB": "Light Blush", "BK": "Black", "AB": "Anchor Blue", "LBL": "Light Blue", "SND": "Sand"}
         }
     """
     return {
