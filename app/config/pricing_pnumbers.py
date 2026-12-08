@@ -472,6 +472,7 @@ APPLE_WATCH_STRAP_VARIANTS: Dict[str, Dict[str, str]] = {
         "SND": "Sand",
         "AB": "Anchor Blue",
         "LBL": "Light Blue",
+        "DK": "Dark Bronze",
     },
 }
 
