@@ -302,6 +302,29 @@ APPLE_PRICING_USD: Dict[str, Dict[str, float]] = {
         '512GB': 2499.0,
         '1TB': 2899.0,
     },
+
+    # MacBook Pro 14" M6 (12C CPU / 12C GPU)
+    'MACBOOK PRO (14-INCH M6': {
+        '16GB/1TB/12C CPU / 12C GPU': 1999.0,
+        '24GB/1TB/12C CPU / 12C GPU': 2199.0,
+        '32GB/1TB/12C CPU / 12C GPU': 2399.0,
+        '16GB/2TB/12C CPU / 12C GPU': 2499.0,
+        '24GB/2TB/12C CPU / 12C GPU': 2699.0,
+        '32GB/2TB/12C CPU / 12C GPU': 2899.0,
+        '16GB/4TB/12C CPU / 12C GPU': 3499.0,
+        '24GB/4TB/12C CPU / 12C GPU': 3699.0,
+        '32GB/4TB/12C CPU / 12C GPU': 3899.0,
+        # Fallbacks sin chip detectado
+        '16GB/1TB': 1999.0,
+        '24GB/1TB': 2199.0,
+        '32GB/1TB': 2399.0,
+        '16GB/2TB': 2499.0,
+        '24GB/2TB': 2699.0,
+        '32GB/2TB': 2899.0,
+        '16GB/4TB': 3499.0,
+        '24GB/4TB': 3699.0,
+        '32GB/4TB': 3899.0,
+    },
     
     # ============================================================
     # Apple Watch Series
